@@ -4,6 +4,10 @@ This project is a **simulated multi‑site enterprise network** built in Cisco P
 
 ---
 
+## Topology overview
+
+Logical topology (HQ + Branch):
+
 ## Network design and topology
 
 ### Sites and devices
@@ -17,6 +21,8 @@ This project is a **simulated multi‑site enterprise network** built in Cisco P
   - 1 x Cisco 2911 router (`R2`)
   - 1 x Cisco 2960 switch (`S2`)
   - 2 x PCs (`PC-B1`, `PC-B2`)
+
+
 
 ### Physical connectivity
 
